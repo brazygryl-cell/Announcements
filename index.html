@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameLab | Final Project Wrap-Up</title>
+<style>
+:root{--ink:#22234b;--purple:#6245be;--pink:#ffd3e8;--mint:#c8f5df;--blue:#d7eaff;--yellow:#fff0b1;--paper:#fff;--line:#22234b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#f8f4ff;line-height:1.55}a{color:inherit}main{max-width:1100px;margin:auto;padding:24px 20px 55px}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.05;letter-spacing:-.055em;margin:14px 0}h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;margin-bottom:12px}h3{font-size:1.12rem;margin-bottom:6px}p{margin-bottom:12px}.hero,.panel,.slide,.task{border:2px solid var(--line);border-radius:20px;box-shadow:5px 5px 0 var(--line)}.hero{background:var(--pink);padding:clamp(24px,5vw,48px);position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;right:30px;top:12px;font-size:clamp(3rem,8vw,7rem);color:#fff;pointer-events:none}.hero p{max-width:700px;font-size:1.1rem}.eyebrow{font-weight:850;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}.tag{display:inline-block;background:#fff;border:2px solid var(--line);border-radius:99px;padding:5px 12px;font-size:.82rem;font-weight:800}.nav{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}.nav a{padding:9px 15px;border:2px solid var(--line);border-radius:12px;background:white;text-decoration:none;font-weight:750}.nav a:hover,.nav a:focus-visible{background:var(--yellow)}.panel{background:#fff;padding:clamp(18px,3vw,30px);margin:30px 0;scroll-margin-top:16px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.task{padding:17px;background:var(--blue);box-shadow:3px 3px 0 var(--line)}.task:nth-child(2n){background:var(--mint)}.num{display:inline-grid;place-items:center;width:30px;height:30px;border:2px solid var(--line);border-radius:10px;background:white;font-weight:900;margin-bottom:8px}.callout{background:var(--yellow);border:2px solid var(--line);border-radius:12px;padding:16px;margin:18px 0}.callout p:last-child,.task p:last-child,.slide p:last-child{margin-bottom:0}code{font-family:ui-monospace,Consolas,monospace;background:#f2ecff;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#272440;color:#fff;padding:16px;border-radius:12px;overflow:auto;font-size:.87rem;line-height:1.6}pre code{background:none;padding:0;color:inherit}.slides{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.slide{padding:16px;background:var(--pink);box-shadow:3px 3px 0 var(--line)}.slide:nth-child(3n+2){background:var(--blue)}.slide:nth-child(3n){background:var(--mint)}.mock{min-height:120px;border:2px solid var(--line);border-radius:9px;background:#fff;padding:12px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;margin-bottom:12px;line-height:1.25}.mock strong{font-size:1.1rem}.mock small{margin-top:8px}.emoji{font-size:2rem}.muted{font-size:.9rem;color:#514e70}.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}.example{border:2px solid var(--line);border-radius:12px;padding:16px;background:#fff4f4}.example.good{background:#e5fae8}.check{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px dashed #bbb3cf;cursor:pointer}.check input{width:23px;height:23px;flex:none;accent-color:var(--purple);margin:2px 0}.check:has(input:checked) span{color:#514e70;text-decoration:line-through}.progress{height:14px;background:#eae4f6;border:1px solid var(--line);border-radius:20px;overflow:hidden;margin:10px 0}.progress div{height:100%;width:0;background:var(--purple);transition:width .2s}.reset{font:inherit;font-weight:750;border:2px solid var(--line);border-radius:10px;background:var(--yellow);padding:8px 14px;cursor:pointer}footer{text-align:center;margin-top:34px;font-weight:700}.tip{font-weight:750;color:var(--purple)}@media(max-width:750px){.slides{grid-template-columns:repeat(2,minmax(0,1fr))}.hero:after{opacity:.5}}@media(max-width:500px){.grid,.slides,.compare{grid-template-columns:1fr}.hero:after{display:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.progress div{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<span class="tag">🎮 Grade 6 • Intro to STEM</span>
+<h1>GameLab: Final Level!</h1>
+<p>It's time to wrap up your coding project and show off what you created. Your game does <strong>not</strong> have to be perfect or completely finished. Your work should show consistent code structure, effort, creativity and an understanding of how your game is supposed to work.</p>
+<strong>Finish what you can. Explain what you know. Present it proudly.</strong>
+</header>
+<nav class="nav" aria-label="Page sections"><a href="#code">🛠️ Fix my code</a><a href="#slides">🎨 Make my slides</a><a href="#present">🎤 Present my game</a><a href="#submit">✅ Final checklist</a></nav>
+<section class="panel" id="code">
+<div class="eyebrow">Mission 01 / Coding</div><h2>My code is broken or incomplete. Now what?</h2>
+<p>Don't delete your project or start over just because something isn't working. Try these steps first.</p>
+<div class="grid">
+<article class="task"><span class="num">1</span><h3>Save &amp; organize</h3><p>Keep your original code. Check that your HTML, CSS and JavaScript are in their correct sections or connected files. Indent your code so it is easy to read.</p></article>
+<article class="task"><span class="num">2</span><h3>Find one problem</h3><p>Check spelling, matching brackets, closing tags, quotation marks and matching names for IDs, classes and variables. Compare with your class example.</p></article>
+<article class="task"><span class="num">3</span><h3>Test one change at a time</h3><p>Save and refresh your game. Did it improve? If not, undo the change and try another. If available, check the browser console for errors.</p></article>
+<article class="task"><span class="num">4</span><h3>Explain what's unfinished</h3><p>Leave a short comment near an unfinished section or explain it in your slides. Tell us what you wanted the code to do, what you tried and what you would fix next.</p></article>
+</div>
+<div class="callout"><strong>What does consistent code structure look like?</strong><p>HTML builds the game, CSS designs it, and JavaScript controls what happens. Your code should be organized and your names should match across sections. Separate files are fine too.</p></div>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;My Game&lt;/title&gt;
+  &lt;style&gt;
+    /* CSS: game appearance */
+    #player { font-size: 40px; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- HTML: game elements --&gt;
+  &lt;button id="player"&gt;⭐&lt;/button&gt;
+  &lt;script&gt;
+    // JavaScript: game behavior
+    let score = 0;
+    // TODO: Add points when the player is clicked.
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p class="muted">This is a tiny example of organized but unfinished code, not a replacement for your own game. The button appears, but clicking it does not add points yet.</p>
+<div class="callout"><strong>Still broken?</strong> Submit the code you have. Be ready to explain your game idea, identify what works (if anything), and describe what is not working. Use a screenshot of your code, a drawing or a game mockup if the game cannot load. Label mockups as planned designs. A broken game is not a reason to submit nothing.</div>
+</section>
+<section class="panel" id="slides">
+<div class="eyebrow">Mission 02 / Design</div><h2>Build your Google Slides or Canva presentation</h2>
+<p>Think like a game developer showing off a new release! Use this suggested six-slide layout to tell the story of your project. You can combine related slides if your presentation stays clear.</p>
+<div class="slides">
+<article class="slide"><div class="mock"><span class="emoji">🚀</span><strong>Space Dash</strong><small>Created by: Your Name</small></div><h3>1. Game title</h3><p>Game name, your name, and a cover image or game logo.</p></article>
+<article class="slide"><div class="mock"><span class="emoji">🏆</span><strong>Collect stars!</strong><small>Dodge obstacles • Earn points</small></div><h3>2. Game idea</h3><p>What is your game about? What is the goal? Show the theme with a picture or icons.</p></article>
+<article class="slide"><div class="mock"><span class="emoji">🕹️</span><strong>How to play</strong><small>Click → Collect → Score</small></div><h3>3. Gameplay</h3><p>Show the controls, rules and how to win or earn points. Explain your intended gameplay if it is unfinished.</p></article>
+<article class="slide"><div class="mock"><strong>My code</strong><small>HTML = structure<br>CSS = design<br>JS = behavior</small></div><h3>4. Behind the code</h3><p>Include a screenshot of your own code. Highlight a small section and explain what it does or is meant to do.</p></article>
+<article class="slide"><div class="mock"><span class="emoji">🛠️</span><strong>Challenge unlocked</strong><small>Problem: score not updating<br>Next: check click event</small></div><h3>5. Challenges &amp; fixes</h3><p>Show one problem, what you tried, and what you would improve. It's okay if you haven't fixed it yet!</p></article>
+<article class="slide"><div class="mock"><span class="emoji">🌟</span><strong>My final game</strong><small>What I learned • Next upgrade</small></div><h3>6. Showcase</h3><p>Add a game screenshot or labeled mockup. Share one thing you learned and one future improvement.</p></article>
+</div>
+<h3 style="margin-top:26px">Make your slides fun, not full of paragraphs.</h3>
+<div class="compare"><div class="example"><h3>❌ Too many words</h3><p>My game is about a character that has to collect stars and the player has to click on the character to get points and I wanted to make it move around...</p></div><div class="example good"><h3>✅ Easy to present</h3><p style="font-size:1.3rem;font-weight:850">⭐ Collect stars<br>🖱️ Click to score<br>🏆 Beat your record</p><p class="muted">Add a screenshot and explain the rest out loud.</p></div></div>
+<div class="callout"><strong>Design tips:</strong> Pick 2–3 matching colors, use big readable titles, keep text to a few short phrases per slide, and add screenshots, icons, game characters or shapes. Use animations only when they help. Make sure the text is easy to see!</div>
+</section>
+<section class="panel" id="present">
+<div class="eyebrow">Mission 03 / Showcase</div><h2>Be ready to talk about your game</h2>
+<p>You are the developer! Show what you understand instead of reading every word on the slide. Practice answering these questions in your own words:</p>
+<div class="grid"><article class="task"><h3>🎯 What did you build?</h3><p>Describe your idea and what the player is supposed to do.</p></article><article class="task"><h3>💻 How does your code work?</h3><p>Point to one part of your code and explain its purpose.</p></article><article class="task"><h3>🔧 What was challenging?</h3><p>Tell us what you tried and what you learned from it.</p></article><article class="task"><h3>✨ What would you add next?</h3><p>Share one improvement or new feature you would make with more time.</p></article></div>
+<p class="tip" style="margin-top:20px">If your game runs, demonstrate it. If not, use screenshots or a labeled mockup and explain your intended gameplay. Don't pretend a broken feature works.</p>
+</section>
+<section class="panel" id="submit">
+<div class="eyebrow">Final mission / Submission</div><h2>Ready to turn it in?</h2>
+<p>Check off each item as you finish. This is a self-check, not a grade.</p>
+<div id="count" aria-live="polite">0 of 7 complete</div><div class="progress" role="progressbar" aria-label="Submission checklist progress" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><div id="bar"></div></div>
+<div id="checks">
+<label class="check"><input type="checkbox"><span>I saved my original game code, even if it is incomplete or broken.</span></label>
+<label class="check"><input type="checkbox"><span>My code is organized and I checked for matching names and missing tags or brackets.</span></label>
+<label class="check"><input type="checkbox"><span>I can explain at least one part of my code and what my game is supposed to do.</span></label>
+<label class="check"><input type="checkbox"><span>My Google Slides or Canva presentation includes my name, game idea, gameplay, code and reflection.</span></label>
+<label class="check"><input type="checkbox"><span>My slides use clear visuals and short phrases instead of long paragraphs.</span></label>
+<label class="check"><input type="checkbox"><span>I included a screenshot or labeled mockup and explained anything unfinished.</span></label>
+<label class="check"><input type="checkbox"><span>I submitted my code and presentation in Google Classroom as instructed, with working view access if sharing a link.</span></label>
+</div>
+<button class="reset" id="reset" type="button" style="margin-top:16px">Reset checklist</button>
+<p id="done" role="status" style="font-weight:800;margin-top:16px"></p>
+<p class="muted">Checklist progress is saved in this browser when storage is available. It does not submit your assignment.</p>
+</section>
+<footer>🎮 GameLab • Ms. CJ • Grade 6 Intro to STEM<br>Progress over perfection!</footer>
+</main>
+<script>
+const boxes=[...document.querySelectorAll('#checks input')], key='gamelab-wrapup-v1';
+try{const saved=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(saved))boxes.forEach((b,i)=>b.checked=!!saved[i]);}catch(e){}
+function refresh(){const n=boxes.filter(b=>b.checked).length;document.getElementById('count').textContent=n+' of '+boxes.length+' complete';document.getElementById('bar').style.width=(100*n/boxes.length)+'%';document.querySelector('.progress').setAttribute('aria-valuenow',n);document.getElementById('done').textContent=n===boxes.length?'🎉 Final level complete! Nice work.':'';try{localStorage.setItem(key,JSON.stringify(boxes.map(b=>b.checked)));}catch(e){}}
+boxes.forEach(b=>b.addEventListener('change',refresh));document.getElementById('reset').addEventListener('click',()=>{boxes.forEach(b=>b.checked=false);refresh()});refresh();
+</script>
+</body>
+</html>
